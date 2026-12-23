@@ -4,3 +4,4 @@
 `· . ✿　 　　⊹　　　ask b4 friending <br>
 　 　　　　don't gift unless friend 　✦ .　　　⊹ <br>
 ✦　　　　 　⊹　　don't copy or take inspo <br>
+　　　 　[Read this before friending](https://ecopony.straw.page)
